@@ -484,15 +484,20 @@ h1, h2, h3, h4 {
 /* Hero Section */
 .hero {
   position: relative;
-  padding-block: 48px 72px;
+  padding-block: 36px 64px;
   overflow: hidden;
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: 40px;
+.hero-stack {
+  display: flex;
+  flex-direction: column;
   align-items: center;
+  gap: 24px;
+}
+
+.hero-head {
+  text-align: center;
+  max-width: 880px;
 }
 
 .hero-badge {
@@ -506,41 +511,74 @@ h1, h2, h3, h4 {
   color: var(--gold-rich);
   font-size: 0.88rem;
   font-weight: 800;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .hero h1 {
-  font-size: clamp(1.9rem, 4vw, 3.15rem);
-  line-height: 1.25;
-  margin-bottom: 16px;
+  font-size: clamp(1.85rem, 3.8vw, 3rem);
+  line-height: 1.26;
+  margin-bottom: 0;
+}
+
+.hero-media {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  margin-inline: auto;
+}
+
+.hero-media .video-inner {
+  aspect-ratio: 9 / 11;
+  max-height: 500px;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.hero-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 780px;
+  width: 100%;
+  gap: 20px;
 }
 
 .hero-lead {
   font-size: 1.08rem;
   color: var(--text-secondary);
-  max-width: 600px;
-  margin-bottom: 24px;
+  max-width: 680px;
+  margin-bottom: 0;
 }
 
 .hero-pills {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
-  margin-bottom: 26px;
-  max-width: 580px;
+  margin-bottom: 0;
+  width: 100%;
+  max-width: 640px;
 }
 
 .hero-pill {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 10px 14px;
+  padding: 11px 14px;
   border-radius: 12px;
   background: #ffffff;
   border: 1px solid var(--border-gold);
   box-shadow: 0 4px 12px rgba(29, 23, 17, 0.04);
   color: var(--text-primary);
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   font-weight: 700;
 }
 
@@ -549,24 +587,18 @@ h1, h2, h3, h4 {
   flex-shrink: 0;
 }
 
-.hero-cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 22px;
-}
-
 .hero-call-nudge {
   display: flex;
   align-items: center;
+  text-align: right;
   gap: 12px;
   padding: 14px 18px;
   border-radius: var(--radius-md);
   background: #ffffff;
   border: 1px solid var(--border-gold);
   box-shadow: var(--shadow-card);
-  max-width: 560px;
+  max-width: 640px;
+  width: 100%;
 }
 
 .hero-call-nudge-icon {
@@ -589,11 +621,7 @@ h1, h2, h3, h4 {
   color: var(--cta-green);
 }
 
-/* Hero Visual Showcase */
-.hero-media {
-  position: relative;
-}
-
+/* Hero Video Showcase Frame */
 .video-frame {
   position: relative;
   border-radius: var(--radius-xl);
@@ -740,12 +768,12 @@ h1, h2, h3, h4 {
 
 .floating-thumb-1 {
   top: 72px;
-  right: -28px;
+  right: -110px;
 }
 
 .floating-thumb-2 {
-  bottom: 122px;
-  left: -24px;
+  bottom: 112px;
+  left: -110px;
 }
 
 /* Services Ribbon */
@@ -1597,7 +1625,6 @@ h1, h2, h3, h4 {
     display: inline-flex;
   }
 
-  .hero-grid,
   .builder-card {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -1700,49 +1727,64 @@ h1, h2, h3, h4 {
 
   /* Balanced Mobile Hero */
   .hero {
-    padding-block: 24px 44px;
+    padding-block: 20px 40px;
+  }
+
+  .hero-stack {
+    gap: 16px;
   }
 
   .hero-badge {
-    font-size: 0.8rem;
-    padding: 6px 12px;
-    margin-bottom: 12px;
+    font-size: 0.78rem;
+    padding: 5px 12px;
+    margin-bottom: 10px;
   }
 
   .hero h1 {
-    font-size: 1.65rem;
+    font-size: 1.52rem;
     line-height: 1.32;
-    margin-bottom: 12px;
   }
 
-  .hero-lead {
-    font-size: 0.96rem;
-    margin-bottom: 18px;
+  .hero-media {
+    max-width: 100%;
   }
 
-  .hero-pills {
-    gap: 8px;
-    margin-bottom: 20px;
-  }
-
-  .hero-pill {
-    padding: 8px 10px;
-    font-size: 0.79rem;
-    line-height: 1.35;
+  .hero-media .video-inner,
+  .video-inner {
+    aspect-ratio: 4 / 4.6;
+    max-height: 370px;
   }
 
   .hero-cta-row {
     flex-direction: column;
     align-items: stretch;
     gap: 10px;
-    margin-bottom: 16px;
+    margin-bottom: 0;
   }
 
-  .hero-cta-row .btn-call,
-  .hero-cta-row .btn-outline {
+  .hero-cta-row .btn-call {
     width: 100%;
     padding: 13px 18px;
-    font-size: 0.98rem;
+    font-size: 1rem;
+  }
+
+  .hero-details {
+    gap: 14px;
+  }
+
+  .hero-lead {
+    font-size: 0.94rem;
+  }
+
+  .hero-pills {
+    gap: 8px;
+  }
+
+  .hero-pill {
+    padding: 8px 10px;
+    font-size: 0.79rem;
+    line-height: 1.35;
+    justify-content: flex-start;
   }
 
   .hero-call-nudge {
@@ -1752,11 +1794,6 @@ h1, h2, h3, h4 {
 
   .hero-call-nudge p {
     font-size: 0.85rem;
-  }
-
-  .video-inner {
-    aspect-ratio: 4 / 5;
-    max-height: 430px;
   }
 
   .video-bottom-cta {

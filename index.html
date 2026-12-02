@@ -263,8 +263,8 @@
   <main id="top">
     <!-- Hero Section -->
     <section class="hero" aria-labelledby="hero-heading">
-      <div class="container hero-grid">
-        <div class="hero-content">
+      <div class="container hero-stack">
+        <div class="hero-head">
           <div class="hero-badge">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M12 2l2.6 5.6L21 8.5l-4.5 4.4 1.1 6.3L12 16.2 6.4 19.2l1.1-6.3L3 8.5l6.4-.9L12 2z"/>
@@ -273,63 +273,12 @@
           </div>
 
           <h1 id="hero-heading">
-            شركة خدمة <span class="gold-text">ضيافة رجالي ونسائية</span>
+            خدمة <span class="gold-text">ضيافة رجالي ونسائية</span>
             وفاليه باركينج وكراسي وزوالي
           </h1>
-
-          <p class="hero-lead">
-            نرتقي بمناسباتكم الخاصة والرسمية عبر طواقم ضيافة رجالية ونسائية محترفة، خدمة فاليه باركينج منظمة لاستقبال سيارات الضيوف، وتجهيز متكامل للكراسي والزوالي الفاخرة بمظهر مشرّف يليق بمكانتكم.
-          </p>
-
-          <div class="hero-pills">
-            <span class="hero-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              خدمة ضيافة رجالي بزي تراثي فاخر
-            </span>
-            <span class="hero-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              خدمة فاليه باركينج وإيقاف السيارات
-            </span>
-            <span class="hero-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              تأجير كراسي VIP وزوالي فاخرة
-            </span>
-            <span class="hero-pill">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-              ضيافة نسائية وتقديمات موهيتو راقية
-            </span>
-          </div>
-
-          <div class="hero-cta-row">
-            <a href="tel:90000000" class="btn-call btn-call-lg" data-call-source="hero_primary_cta" data-cursor-label="اتصل الآن">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
-              </svg>
-              <span>اتصل بنا الآن:</span>
-              <span class="phone-num">90000000</span>
-            </a>
-            <a href="#builder" class="btn-outline" data-cursor-label="تخصيص">
-              <span>صمّم ضيافة مناسبتك</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <line x1="19" y1="12" x2="5" y2="12"/>
-                <polyline points="12 19 5 12 12 5"/>
-              </svg>
-            </a>
-          </div>
-
-          <div class="hero-call-nudge">
-            <div class="hero-call-nudge-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              </svg>
-            </div>
-            <p>
-              تواصل معنا مباشرة عبر الهاتف <strong>90000000</strong> لاختيار التجهيزات المناسبة لضيوفكم في حفلات الزفاف، الديوانيات، الاستقبالات، والفعاليات الرسمية.
-            </p>
-          </div>
         </div>
 
-        <!-- Hero Real Video + Floating Media Showcase -->
+        <!-- Hero Real Video (Directly Under Main Headline) -->
         <div class="hero-media">
           <div class="floating-thumb floating-thumb-1">
             <img src="assets/men-hospitality-coffee-dates.jpeg" alt="صباب قهوة عربية بالزي التراثي مع صينية تمور وحلويات" loading="eager">
@@ -376,6 +325,54 @@
                 <a href="tel:90000000" data-call-source="hero_video_overlay" data-cursor-label="اتصل الآن">اتصل 90000000</a>
               </div>
             </div>
+          </div>
+        </div>
+
+        <!-- Call CTA Directly Under Video -->
+        <div class="hero-cta-row">
+          <a href="tel:90000000" class="btn-call btn-call-lg" data-call-source="hero_primary_cta" data-cursor-label="اتصل الآن">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>اتصل بنا الآن:</span>
+            <span class="phone-num">90000000</span>
+          </a>
+        </div>
+
+        <!-- Description & Service Highlights Below Video & Call Button -->
+        <div class="hero-details">
+          <p class="hero-lead">
+            نرتقي بمناسباتكم الخاصة والرسمية عبر طواقم ضيافة رجالية ونسائية محترفة، خدمة فاليه باركينج منظمة لاستقبال سيارات الضيوف، وتجهيز متكامل للكراسي والزوالي الفاخرة بمظهر مشرّف يليق بمكانتكم.
+          </p>
+
+          <div class="hero-pills">
+            <span class="hero-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              خدمة ضيافة رجالي بزي تراثي فاخر
+            </span>
+            <span class="hero-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              خدمة فاليه باركينج وإيقاف السيارات
+            </span>
+            <span class="hero-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              تأجير كراسي VIP وزوالي فاخرة
+            </span>
+            <span class="hero-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              ضيافة نسائية وتقديمات موهيتو راقية
+            </span>
+          </div>
+
+          <div class="hero-call-nudge">
+            <div class="hero-call-nudge-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <p>
+              تواصل معنا مباشرة عبر الهاتف <strong>90000000</strong> لاختيار التجهيزات المناسبة لضيوفكم في حفلات الزفاف، الديوانيات، الاستقبالات، والفعاليات الرسمية.
+            </p>
           </div>
         </div>
       </div>
