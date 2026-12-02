@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://example.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://example.com/assets/men-hospitality-coffee-dates.jpeg</image:loc>
+      <image:title>خدمة ضيافة رجالي وتقديم القهوة العربية والتمور</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/men-hospitality-tea-service.jpeg</image:loc>
+      <image:title>تقديم الشاي للضيافة الرجالية بالزي التراثي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/women-hospitality-mojito-service.jpeg</image:loc>
+      <image:title>ضيافة نسائية وتقديمات موهيتو فاخرة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/tents-carpets-majlis-setup.jpeg</image:loc>
+      <image:title>خدمة كراسي وزوالي وتجهيز المجالس والخيام</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/vip-chairs-seating-hall.jpeg</image:loc>
+      <image:title>تأجير كراسي VIP منجدة للقاعات والفعاليات</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://example.com/assets/valet-parking-service.jpeg</image:loc>
+      <image:title>خدمة فاليه باركينج لإيقاف وتنظيم السيارات</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://example.com/assets/men-hospitality-coffee-dates.jpeg</video:thumbnail_loc>
+      <video:title>استعراض ركن الضيافة الفاخر</video:title>
+      <video:description>فيديو يستعرض ركن الضيافة المضيء والدلال الذهبية وتجهيزات الضيافة المتكاملة.</video:description>
+      <video:content_loc>https://example.com/assets/hospitality-station-video.mp4</video:content_loc>
+    </video:video>
+  </url>
+</urlset>
